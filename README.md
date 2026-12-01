@@ -6,7 +6,7 @@ A keyboard you can talk to. Tap the bird, talk, and Myna types it. Your voice is
 
 ## Get it
 
-1. Download **Myna-2.6.apk** from the [latest release](https://github.com/aniketshaw748-hub/myna/releases/latest) on your Android phone.
+1. Download **Myna-2.7.apk** from the [latest release](https://github.com/aniketshaw748-hub/myna/releases/latest) on your Android phone.
 2. Open it. If Android asks, allow your browser or Files app to install apps.
 3. Open Myna and follow the three steps: download the speech model (about 730 MB, once, on Wi-Fi), allow the microphone, and turn on the Myna keyboard.
 
@@ -19,7 +19,6 @@ Android 9 or newer, 64-bit phones (arm64). The app updates itself after that.
 - It is a full keyboard too: suggestions, autocorrect, emoji, clipboard history, one-handed mode, day and night looks. English out of the box; Hinglish and more languages in Keyboard settings.
 - **History** keeps every dictation with its recording. Tap one to copy it.
 - **Words**: add names and terms Myna should spell your way.
-- Prefer your current keyboard? Turn on the **floating bird** in Settings instead: a small bird beside any text box that does the same thing. (Payment apps often refuse to open while a floating helper like this is on. The keyboard has no such problem.)
 
 ![Myna's own screens](screens.png)
 
