@@ -1,6 +1,6 @@
 # Myna
 
-Talk, and Myna types it into any app. Your voice is turned into text on your phone; nothing is sent to a server.
+Talk, and Myna types it into any app. Your voice is turned into text on your phone; nothing is sent anywhere unless you choose to share.
 
 ![Myna screens](screens.png)
 
