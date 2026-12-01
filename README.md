@@ -6,7 +6,7 @@ Talk, and Myna types it into any app. Your voice is turned into text on your pho
 
 ## Get it
 
-1. Download **Myna-1.9.apk** from the [latest release](https://github.com/aniketshaw748-hub/myna/releases/latest) on your Android phone.
+1. Download **Myna-1.10.apk** from the [latest release](https://github.com/aniketshaw748-hub/myna/releases/latest) on your Android phone.
 2. Open it. If Android asks, allow your browser or Files app to install apps.
 3. Open Myna and follow the three steps: download the speech model (about 730 MB, once, on Wi-Fi), allow the microphone, and switch Myna on in Accessibility settings.
 
