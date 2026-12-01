@@ -6,7 +6,7 @@ A keyboard you can talk to. Tap the bird, talk, and Myna types it. Your voice is
 
 ## Get it
 
-1. Download **Myna-2.2.0.apk** from the [latest release](https://github.com/aniketshaw748-hub/myna/releases/latest) on your Android phone.
+1. Download **Myna-2.2.1.apk** from the [latest release](https://github.com/aniketshaw748-hub/myna/releases/latest) on your Android phone.
 2. Open it. If Android asks, allow your browser or Files app to install apps.
 3. Open Myna and follow the three steps: download the speech model (about 730 MB, once, on Wi-Fi), allow the microphone, and turn on the Myna keyboard.
 
