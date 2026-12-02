@@ -6,7 +6,7 @@ A keyboard you can talk to. Tap the bird, talk, and Myna types it. Your voice is
 
 ## Get it
 
-1. Download **Myna-2.2.1.apk** from the [latest release](https://github.com/aniketshaw748-hub/myna/releases/latest) on your Android phone.
+1. Download **Myna-2.3.0.apk** from the [latest release](https://github.com/aniketshaw748-hub/myna/releases/latest) on your Android phone.
 2. Open it. If Android asks, allow your browser or Files app to install apps.
 3. Open Myna and follow the three steps: download the speech model (about 730 MB, once, on Wi-Fi), allow the microphone, and turn on the Myna keyboard.
 
@@ -41,6 +41,7 @@ The speech model is separate and has its own licence (below).
 - Speech model: a fine-tune of NVIDIA Parakeet. Licensed by NVIDIA Corporation under the
   [NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/).
 - Speech engine: [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) (MIT).
+- Word lists: built from AOSP/HeliBoard lists (Apache-2.0, CC BY 4.0), Leipzig Corpora (CC BY 4.0), HermitDave FrequencyWords (CC BY-SA 4.0), PHINC and HinGE (CC BY 4.0), Hinglish-TOP (Apache-2.0), Dakshina (CC BY-SA 4.0), CMU Hinglish DoG (CC BY-SA 3.0), Wikidata (CC0), GeoNames (CC BY 4.0) and Wikipedia's list of common misspellings (CC BY-SA). The dictionaries are shared under CC BY-SA 4.0; full list in the [source](https://github.com/aniketshaw748-hub/myna-android/blob/myna/dictionaries/SOURCES.md).
 - Typeface: [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) (SIL Open Font License).
 
 Myna is free and non-profit for now.
