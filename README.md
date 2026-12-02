@@ -6,7 +6,7 @@ A keyboard you can talk to. Tap the bird, talk, and Myna types it. Your voice is
 
 ## Get it
 
-1. Download **Myna-2.3.1.apk** from the [latest release](https://github.com/aniketshaw748-hub/myna/releases/latest) on your Android phone.
+1. Download **Myna-2.4.0.apk** from the [latest release](https://github.com/aniketshaw748-hub/myna/releases/latest) on your Android phone.
 2. Open it. If Android asks, allow your browser or Files app to install apps.
 3. Open Myna and follow the three steps: download the speech model (about 730 MB, once, on Wi-Fi), allow the microphone, and turn on the Myna keyboard.
 
@@ -26,6 +26,7 @@ Android 9 or newer, 64-bit phones (arm64). The app updates itself after that.
 
 Speech is turned into text on your phone. History and recordings stay on your phone.
 What you type on the keyboard stays on your phone too: the keyboard never sends it anywhere.
+Myna sends anonymous usage counts (app opened, dictation finished and how long it took, updates, crashes) so we can fix problems; never what you type or say. Turn them off in Settings.
 "Help make Myna better" is an optional choice, off by default. If you turn it on, the recordings and text of the
 dictations you make from then on are shared on Wi-Fi to a private store used only to train Myna. You can turn it off
 and delete everything you shared from Settings. Full details: [getmyna.pages.dev/privacy](https://getmyna.pages.dev/privacy).
