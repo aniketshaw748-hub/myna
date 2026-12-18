@@ -2,7 +2,7 @@
 
 Myna is a free Android keyboard you can talk to. Tap the bird, talk, and your phone turns your voice into text on its own, with no server in between.
 
-Version 2.6.0. Android 9 or newer, 64-bit phones (arm64). There is also [Myna for Windows](#myna-for-windows).
+Version 2.6.1. Android 9 or newer, 64-bit phones (arm64). There is also [Myna for Windows](#myna-for-windows).
 
 ![Myna's top row: menu, Meme Finder, clipboard, Vault and the bird](myna-2.6-top-row.png)
 
