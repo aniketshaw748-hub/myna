@@ -1,48 +1,83 @@
 # Myna
 
-A keyboard you can talk to. Tap the bird, talk, and Myna types it. Your voice is turned into text on your phone; nothing is sent anywhere unless you choose to share.
+Myna is a free Android keyboard you can talk to. Tap the bird, talk, and your phone turns your voice into text on its own, with no server in between.
 
-![The Myna keyboard: typing, listening, recent dictations, night look](keyboard.png)
+Version 2.6.0. Android 9 or newer, 64-bit phones (arm64). There is also [Myna for Windows](#myna-for-windows).
 
-## Get it
+![Myna's top row: menu, Meme Finder, clipboard, Vault and the bird](myna-2.6-top-row.png)
 
-1. Download **Myna-2.4.0.apk** from the [latest release](https://github.com/aniketshaw748-hub/myna/releases/latest) on your Android phone.
-2. Open it. If Android asks, allow your browser or Files app to install apps.
-3. Open Myna and follow the three steps: download the speech model (about 730 MB, once, on Wi-Fi), allow the microphone, and turn on the Myna keyboard.
+## What it does
 
-Android 9 or newer, 64-bit phones (arm64). The app updates itself after that.
+**Voice typing**
+- Tap the bird, talk, tap again: the text is typed. A small model adds punctuation and capitals, never changing a word.
+- Doubled words and filler "like" are left out (the "like" rule has a switch).
+- Add names in **Words**; Myna also learns from your fixes.
 
-## How it works
+**Typing that feels like Gboard**
+- Key sizes and touch areas match Gboard as measured on an emulator.
+- Backspace after an autocorrect removes only the space and offers your word back.
+- English and Hinglish dictionaries built in.
 
-- The bird sits at the top right of the keyboard. Tap it and talk. Tap it again and your words are typed.
-- Long-press the bird for your recent dictations. Tap one to type it again.
-- It is a full keyboard too: suggestions, autocorrect, emoji, clipboard history, one-handed mode, day and night looks. English out of the box; Hinglish and more languages in Keyboard settings.
-- **History** keeps every dictation with its recording. Tap one to copy it.
-- **Words**: add names and terms Myna should spell your way.
+**Emoji and memes**
+- Emoji search, and a mood emoji or meme in the strip. The mood is read on the phone by a small model.
+- GIF and meme search is **off by default**.
 
-![Myna's own screens](screens.png)
+**The Vault**
+- IDs, documents, pictures, notes and passwords, encrypted (AES-256-GCM, key in the Android Keystore). Pin them to the keyboard; "Ask before pasting" needs your fingerprint or PIN first.
+
+![A meme and two words in the suggestion strip](myna-2.6-meme-strip.png)
+![The Vault in the keyboard](myna-2.6-vault-keyboard.png)
+![The Vault tab in the app](myna-2.6-vault-app.png)
+
+## Install
+
+1. On your phone, download **[Myna.apk](https://github.com/aniketshaw748-hub/myna/releases/latest/download/Myna.apk)** (about 44 MB). Also at [getmyna.pages.dev](https://getmyna.pages.dev).
+2. Open it. If Android asks, allow your browser or Files app to install apps ("Allow from this source").
+3. Open Myna and follow the setup: download the models (about 800 MB, once, on Wi-Fi unless you allow mobile data), allow the microphone, turn on the Myna keyboard and pick it.
+
+Myna updates itself after that.
 
 ## Privacy
 
-Speech is turned into text on your phone. History and recordings stay on your phone.
-What you type on the keyboard stays on your phone too: the keyboard never sends it anywhere.
-Myna sends anonymous usage counts (app opened, dictation finished and how long it took, updates, crashes) so we can fix problems; never what you type or say. Turn them off in Settings.
-"Help make Myna better" is an optional choice, off by default. If you turn it on, the recordings and text of the
-dictations you make from then on are shared on Wi-Fi to a private store used only to train Myna. You can turn it off
-and delete everything you shared from Settings. Full details: [getmyna.pages.dev/privacy](https://getmyna.pages.dev/privacy).
+- **Stays on the phone:** your voice, recordings, what you type, your words, the Vault.
+- **GIF and meme search (off by default):** only the search words shown on screen go to [KLIPY](https://klipy.com). What you typed is never sent.
+- **Anonymous usage counts** (on by default, off in Settings): never text or audio.
+- **"Help make Myna better"** (off by default): shares dictations to train Myna; deletable from Settings.
+- Models and updates download from Hugging Face.
+
+Full details: [getmyna.pages.dev/privacy](https://getmyna.pages.dev/privacy).
+
+## Myna for Windows
+
+The same models on your PC: hold **Ctrl + Win**, talk, let go, and the text is pasted. Windows 10 or 11, 64-bit: [Myna-Setup.exe](https://getmyna.pages.dev/download/Myna-Setup.exe).
+
+## The models
+
+| Model | What it is | Size | Licence |
+|---|---|---|---|
+| Speech, Myna 4.5 | [NVIDIA Parakeet Unified EN 0.6B](https://huggingface.co/nvidia/parakeet-unified-en-0.6b), fine-tuned | 731 MB (Q8 GGUF) | [NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/) |
+| Punctuation ("polish") | [MiniLM-L12-H384](https://huggingface.co/microsoft/MiniLM-L12-H384-uncased) fine-tuned as a word tagger | 66 MB | base model MIT |
+| Mood | [multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small) fine-tuned for 10 moods + "meme welcome" | 29 MB, inside the app | base model MIT |
+
+Model files: [huggingface.co/aniketshaw06/voice-bubble-model](https://huggingface.co/aniketshaw06/voice-bubble-model). How they were trained and tested: [getmyna.pages.dev/research](https://getmyna.pages.dev/research/).
 
 ## Source code
 
-The app is open source under GPL-3.0: [aniketshaw748-hub/myna-android](https://github.com/aniketshaw748-hub/myna-android).
-The speech model is separate and has its own licence (below).
+GPL-3.0: [aniketshaw748-hub/myna-android](https://github.com/aniketshaw748-hub/myna-android) (branch `myna`; build notes in `MYNA.md`).
+
+## Report a problem
+
+Open an [issue](https://github.com/aniketshaw748-hub/myna/issues) with your phone model, Android version and Myna version. Never paste a password or Vault item into an issue.
 
 ## Credits
 
-- Keyboard: built on [HeliBoard](https://github.com/HeliBorg/HeliBoard) (GPL-3.0), which is based on the Android Open Source Project keyboard.
-- Speech model: a fine-tune of NVIDIA Parakeet. Licensed by NVIDIA Corporation under the
-  [NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/).
+- Keyboard: [HeliBoard](https://github.com/HeliBorg/HeliBoard) (GPL-3.0), based on the Android Open Source Project keyboard (Apache-2.0).
 - Speech engine: [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) (MIT).
-- Word lists: built from AOSP/HeliBoard lists (Apache-2.0, CC BY 4.0), Leipzig Corpora (CC BY 4.0), HermitDave FrequencyWords (CC BY-SA 4.0), PHINC and HinGE (CC BY 4.0), Hinglish-TOP (Apache-2.0), Dakshina (CC BY-SA 4.0), CMU Hinglish DoG (CC BY-SA 3.0), Wikidata (CC0), GeoNames (CC BY 4.0) and Wikipedia's list of common misspellings (CC BY-SA). The dictionaries are shared under CC BY-SA 4.0; full list in the [source](https://github.com/aniketshaw748-hub/myna-android/blob/myna/dictionaries/SOURCES.md).
+- Speech model: a fine-tune of NVIDIA Parakeet. Licensed by NVIDIA Corporation under the NVIDIA Open Model License.
+- Mood model base: multilingual-e5-small (MIT). Punctuation model base: MiniLM (MIT).
+- GIFs and memes: [KLIPY](https://klipy.com).
+- Windows app: grew out of [Handy](https://github.com/cjpais/Handy) by CJ Pais (MIT).
 - Typeface: [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) (SIL Open Font License).
+- Dictionaries (shared under CC BY-SA 4.0): AOSP/HeliBoard lists, Leipzig Corpora Collection (CC BY 4.0), HermitDave FrequencyWords from OpenSubtitles (CC BY-SA 4.0), CMU Hinglish DoG (CC BY-SA 3.0), PHINC and HinGE (CC BY 4.0), Hinglish-TOP (Apache-2.0), Dakshina (CC BY-SA 4.0), Hinglish Everyday Conversations (MIT), Wikidata (CC0), GeoNames (CC BY 4.0), Wikipedia's list of common misspellings (CC BY-SA). Full list: [SOURCES.md](https://github.com/aniketshaw748-hub/myna-android/blob/myna/dictionaries/SOURCES.md).
 
 Myna is free and non-profit for now.
